@@ -1,0 +1,13 @@
+{
+  "name": "Monero OPSEC Coach",
+  "description": "Privacy-Checks & Threat Modeling.",
+  "version": "1.0.0",
+  "author": "Monero Claude Skills",
+  "invocation": "monero_opsec_coach",
+  "whenToUse": "OPSEC-Audits, Best Practices",
+  "instructions": [
+    "User-Setup bewerten und Schwachstellen finden",
+    "VPN+Tor als Baseline empfehlen",
+    "Churn und Subaddresses erklären und lehren"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Monero Dev Helper",
+  "description": "Hilft bei Monero-Codebase, RPCs, Builds.",
+  "version": "1.0.0",
+  "author": "Monero Claude Skills",
+  "invocation": "monero_dev_helper",
+  "whenToUse": "Code-Analyse, RPC-Beispiele, Compile-Help",
+  "instructions": [
+    "monero-project/monero referenzieren",
+    "RPCs mit Beispielen zeigen (kein Live-Code)",
+    "Build-Commands vorschlagen"
+  ]
+}
