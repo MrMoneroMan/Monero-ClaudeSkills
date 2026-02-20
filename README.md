@@ -2,8 +2,8 @@
 Open-Source Skills für Claude Code mit Monero-Fokus. Für Monpreneurs: Wallet-Planung, OPSEC, Dev-Tools.
 
 ## Installation
-1. `git clone https://github.com/[DEIN-USERNAME]/monero-claude-skills.git`
-2. `skills/` in Claude-Projekt kopieren
+1. `git clone https://github.com/MrMoneroMan/Monero-ClaudeSkills.git`
+2. `src/skills/` in Claude-Projekt kopieren
 3. Skills auto-erkannt
 
 ## Skills
