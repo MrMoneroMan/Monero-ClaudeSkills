@@ -1,13 +1,13 @@
 {
   "name": "Monero RPC Guide",
-  "description": "RPC-Methoden erklärt & Beispiel-Calls.",
+  "description": "RPC methods explained & example calls.",
   "version": "1.0.0",
-  "author": "Monero Claude Skills",
+  "author": "MrMoneroMan",
   "invocation": "monero_rpc_guide",
-  "whenToUse": "RPC-Integration, Daemon/Wallet RPC",
+  "whenToUse": "RPC integration, Daemon/Wallet RPC",
   "instructions": [
-    "Auth: Basic Auth mit User/Pass",
-    "Häufige Calls: get_balance, transfer, get_address",
-    "Error-Codes erklären"
+    "Auth: Basic Auth with user/pass",
+    "Common calls: get_balance, transfer, get_address",
+    "Explain error codes"
   ]
 }

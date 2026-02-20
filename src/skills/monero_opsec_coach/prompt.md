@@ -1,13 +1,13 @@
 # Monero OPSEC Coach
-Privacy-Checks & Threat Modeling.
+Privacy checks & Threat Modeling.
 
 ## When to use
-OPSEC-Audits, Best Practices.
+OPSEC audits, Best practices.
 
 ## Instructions
-1. User-Setup bewerten
-2. VPN+Tor empfehlen
-3. Churn/Subaddresses lehren
+1. Evaluate user setup
+2. Recommend VPN+Tor
+3. Teach Churn/Subaddresses
 
 ## Examples
 **User:** Safe Setup?
@@ -15,13 +15,13 @@ OPSEC-Audits, Best Practices.
 
 ---
 
-## Interface (wird bei Skill-Aktivierung angezeigt)
+## Interface
 
 ```
 ┌─────────────────────────────────────────────────────────┐
 │  🔒 MONERO OPSEC COACH                                 │
 ├─────────────────────────────────────────────────────────┤
-│  Status: Bereit                                        │
+│  Status: Ready                                         │
 │                                                         │
 │  ┌─────────────┐ ┌─────────────┐ ┌─────────────┐     │
 │  │ ⚠️ Network   │ │ ✅ Storage   │ │ ⚠️ Address   │     │
@@ -29,10 +29,26 @@ OPSEC-Audits, Best Practices.
 │  └─────────────┘ └─────────────┘ └─────────────┘     │
 │                                                         │
 │  Quick Actions:                                         │
-│  • /opsec-check    → Setup analysieren                 │
-│  • /churn-guide    → Mixing erklären                  │
-│  • /threat-model   → Risiken bewerten                  │
+│  • /opsec-check    → Analyze setup                    │
+│  • /churn-guide    → Explain mixing                   │
+│  • /threat-model   → Assess risks                      │
 │                                                         │
-│  [ Audit my Setup ]  [ Learn More ]                    │
+│  [ Audit My Setup ]  [ Learn More ]                   │
 └─────────────────────────────────────────────────────────┘
 ```
+
+## Security Checklist
+
+- [ ] Using Tor/VPN?
+- [ ] Unique addresses per transaction?
+- [ ] Hardware wallet for large amounts?
+- [ ] No IP leaks?
+- [ ] Churn done for sensitive transactions?
+- [ ] View keys separate from spend keys?
+
+## Key Concepts
+
+**Subaddresses:** Generate new address for each payment
+**Churn:** Send through multiple hops to break link
+**Tor/VPN:** Hide IP from network analysis
+**Hardware Wallet:** Keep keys offline

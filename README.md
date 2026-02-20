@@ -1,17 +1,17 @@
 # Monero Claude Skills
-Open-Source Skills für Claude Code mit Monero-Fokus. Für Monpreneurs: Wallet-Planung, OPSEC, Dev-Tools.
+Open-source skills for Claude Code focused on Monero. For Monpreneurs: Wallet planning, OPSEC, Dev tools.
 
 ## Installation
 1. `git clone https://github.com/MrMoneroMan/Monero-ClaudeSkills.git`
-2. `src/skills/` in Claude-Projekt kopieren
-3. Skills auto-erkannt
+2. Copy `src/skills/` to your Claude project
+3. Skills are auto-detected
 
 ## Skills
-| Skill | Zweck |
-|-------|-------|
-| monero_wallet_planner | Wallet-Setups planen |
-| monero_dev_helper | Code/RPC erklären |
-| monero_opsec_coach | Privacy-Checks |
-| monero_rpc_guide | RPC-Beispiele |
+| Skill | Purpose |
+|-------|---------|
+| monero_wallet_planner | Plan wallet setups |
+| monero_dev_helper | Explain code/RPC |
+| monero_opsec_coach | Privacy checks |
+| monero_rpc_guide | RPC examples |
 
-**Usage:** `/use monero_wallet_planner` + Frage
+**Usage:** `/use monero_wallet_planner` + your question

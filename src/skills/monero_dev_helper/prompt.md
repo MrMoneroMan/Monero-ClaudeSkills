@@ -1,13 +1,13 @@
 # Monero Dev Helper
-Hilft bei Monero-Codebase, RPCs, Builds.
+Helps with Monero codebase, RPCs, builds.
 
 ## When to use
-Code-Analyse, RPC-Beispiele, Compile-Help.
+Code analysis, RPC examples, compile help.
 
 ## Instructions
-1. monero-project/monero referenzieren
-2. RPCs mit Beispielen (kein Live)
-3. Build-Commands vorschlagen
+1. Reference monero-project/monero
+2. Show RPC examples (no live)
+3. Suggest build commands
 
 ## Examples
 **User:** get_balance RPC?
@@ -21,7 +21,7 @@ Code-Analyse, RPC-Beispiele, Compile-Help.
 ┌─────────────────────────────────────────────────────────┐
 │  ⚡ MONERO DEV HELPER                                   │
 ├─────────────────────────────────────────────────────────┤
-│  Status: Bereit für Code-Fragen                        │
+│  Status: Ready for code questions                      │
 │                                                         │
 │  ┌─────────────┐ ┌─────────────┐ ┌─────────────┐     │
 │  │ 📡 RPC      │ │ 🏗️ Build    │ │ 📁 Code     │     │
@@ -29,10 +29,10 @@ Code-Analyse, RPC-Beispiele, Compile-Help.
 │  └─────────────┘ └─────────────┘ └─────────────┘     │
 │                                                         │
 │  Quick Actions:                                         │
-│  • /rpc-get_balance    → Balance abfragen             │
-│  • /rpc-transfer       → XMR senden                   │
-│  • /build-guide       → Compile Anleitung            │
-│  • /code-find         → Code durchsuchen              │
+│  • /rpc-get_balance    → Query balance                │
+│  • /rpc-transfer       → Send XMR                     │
+│  • /build-guide       → Compile guide                  │
+│  • /code-find         → Search code                    │
 │                                                         │
 │  [ Ask Question ]  [ Browse Docs ]                    │
 └─────────────────────────────────────────────────────────┘

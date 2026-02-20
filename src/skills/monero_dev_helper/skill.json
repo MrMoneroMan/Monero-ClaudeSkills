@@ -1,13 +1,13 @@
 {
   "name": "Monero Dev Helper",
-  "description": "Hilft bei Monero-Codebase, RPCs, Builds.",
+  "description": "Helps with Monero codebase, RPCs, builds.",
   "version": "1.0.0",
-  "author": "Monero Claude Skills",
+  "author": "MrMoneroMan",
   "invocation": "monero_dev_helper",
-  "whenToUse": "Code-Analyse, RPC-Beispiele, Compile-Help",
+  "whenToUse": "Code analysis, RPC examples, compile help",
   "instructions": [
-    "monero-project/monero referenzieren",
-    "RPCs mit Beispielen zeigen (kein Live-Code)",
-    "Build-Commands vorschlagen"
+    "Reference monero-project/monero",
+    "Show RPCs with examples (no live code)",
+    "Suggest build commands"
   ]
 }

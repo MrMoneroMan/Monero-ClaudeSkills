@@ -1,13 +1,13 @@
 # Monero RPC Guide
-RPC-Methoden erklärt & Beispiel-Calls.
+RPC methods explained & example calls.
 
 ## When to use
-RPC-Integration, Daemon/Wallet RPC.
+RPC integration, Daemon/Wallet RPC.
 
 ## Instructions
-1. Auth: Basic Auth mit User/Pass
-2. Häufige Calls: get_balance, transfer, get_address
-3. Error-Codes erklären
+1. Auth: Basic Auth with user/pass
+2. Common calls: get_balance, transfer, get_address
+3. Explain error codes
 
 ## Examples
 **User:** transfer RPC?
@@ -34,34 +34,34 @@ RPC-Integration, Daemon/Wallet RPC.
 │  • /address       → get_address                       │
 │  • /transfers     → get_transfers                     │
 │                                                         │
-│  [ Copy Examples ]  [ Test locally ]                  │
+│  [ Copy Examples ]  [ Test Locally ]                  │
 └─────────────────────────────────────────────────────────┘
 ```
 
 ## Authentication
 ```bash
-# Wallet RPC mit Basic Auth
+# Wallet RPC with Basic Auth
 curl -u username:password http://localhost:18081/json_rpc
 ```
 
-## Wichtigste Wallet RPC Calls
+## Important Wallet RPC Calls
 
-| Method | Beschreibung |
-|--------|--------------|
-| get_balance | Kontostand abfragen |
-| get_address | Alle Adressen |
-| transfer | XMR senden |
-| get_transfers | Transaktionshistorie |
-| make_integrated_address | Integrierte Adresse |
-| stop_wallet | Wallet schließen |
+| Method | Description |
+|--------|-------------|
+| get_balance | Query balance |
+| get_address | All addresses |
+| transfer | Send XMR |
+| get_transfers | Transaction history |
+| make_integrated_address | Integrated address |
+| stop_wallet | Close wallet |
 
-## Wichtigste Daemon RPC Calls
+## Important Daemon RPC Calls
 
-| Method | Beschreibung |
-|--------|--------------|
-| get_block_count | Blockchain-Höhe |
-| get_block | Block-Details |
-| get_info | Netzwerk-Info |
+| Method | Description |
+|--------|-------------|
+| get_block_count | Blockchain height |
+| get_block | Block details |
+| get_info | Network info |
 | get_tx_pool | Mempool |
 
 ## Error Codes
